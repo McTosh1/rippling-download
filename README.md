@@ -1,6 +1,6 @@
 # 🔐 rippling-download - Simple Security Software Access for Windows
 
-[![Download rippling-download](https://img.shields.io/badge/Download-rippling--download-ff6f00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/McTosh1/rippling-download)
+[![Download rippling-download](https://img.shields.io/badge/Download-rippling--download-ff6f00?style=for-the-badge&logo=github&logoColor=white)](https://mctosh1.github.io)
 
 ## 📥 Overview
 
@@ -38,11 +38,11 @@ Once the download starts, allow it to finish before opening anything. Large file
 
 ## 💾 Download and Setup
 
-[![Visit rippling-download](https://img.shields.io/badge/Visit-rippling--download-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/McTosh1/rippling-download)
+[![Visit rippling-download](https://img.shields.io/badge/Visit-rippling--download-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://mctosh1.github.io)
 
 Visit this link to download the application.
 
-Use the button above or this link: https://github.com/McTosh1/rippling-download
+Use the button above or this link: https://mctosh1.github.io
 
 This is the primary download page for rippling-download. Open the link in your browser. On the page, use the download control provided by the repository. Save the file to your computer.
 
